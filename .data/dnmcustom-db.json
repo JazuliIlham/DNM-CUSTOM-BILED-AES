@@ -1,0 +1,547 @@
+{
+  "products": [
+    {
+      "id": "prod-aes-turbo-se",
+      "slug": "biled-aes-turbo-se-2-5-inch",
+      "name": "BiLED AES Turbo SE 2.5 Inch",
+      "category": "biled",
+      "short_description": "Proyektor BiLED 2.5 inch paling laris untuk motor dan mobil harian. Cut-off RHD rapi, tidak menyilaukan lawan arah.",
+      "box_contents": [
+        "1x / 2x Unit Proyektor BiLED AES Turbo SE 2.5\"",
+        "Driver LED eksternal",
+        "Kabel soket H4 / universal & mur pengunci belakang",
+        "Kartu garansi resmi DNMCUSTOM"
+      ],
+      "electrical_notes": "Wajib menggunakan relay set 12V langsung dari aki agar tegangan stabil dan tidak membebani saklar standar.",
+      "installation_notes": "Cocok untuk reflektor motor bebek/matic/sport dan mobil dengan ruang reflektor standar 2.5 inch.",
+      "specs": {
+        "lens_size_inch": "2.5 Inch",
+        "lens_type": "Blue Lens / Clear Lens",
+        "cutoff_type": "RHD (Flat / Step Rapi)",
+        "color_temp_kelvin": "5700K (Putih Bersih)",
+        "voltage": "12V DC",
+        "low_beam_watt": "45W",
+        "high_beam_watt": "55W",
+        "driver_type": "Eksternal",
+        "cooling": "Turbo Fan + Heatsink Aluminium",
+        "dimensions": "135 x 78 x 72 mm",
+        "weight_gram": 650,
+        "warranty_period": "12 Bulan Tukar Baru (sesuai syarat)",
+        "highlights": [
+          "Cut-off tajam standar RHD Indonesia",
+          "Sinar tebal di tengah, fokus jarak jauh",
+          "Cocok untuk motor 1 lampu maupun mobil 2 lampu"
+        ]
+      },
+      "is_active": true,
+      "created_at": "2026-12-01T00:00:00.000Z",
+      "updated_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "prod-aes-experience",
+      "slug": "biled-aes-experience-3-inch",
+      "name": "BiLED AES Experience 3.0 Inch",
+      "category": "biled",
+      "short_description": "Proyektor BiLED 3.0 inch kelas premium dengan lebar sorotan ekstra untuk perjalanan malam luar kota.",
+      "box_contents": [
+        "1x / 2x Unit Proyektor BiLED AES Experience 3.0\"",
+        "Driver internal terintegrasi",
+        "Bracket universal & ring pengunci",
+        "Kartu garansi resmi DNMCUSTOM"
+      ],
+      "electrical_notes": "Konsumsi daya cukup besar (60W-70W per unit). Wajib relay set + sekring 20A/30A dan cek kondisi kiprok/aki.",
+      "installation_notes": "Ukuran lensa 3 inch membutuhkan ruang reflektor lebih lega; beberapa motor memerlukan coak/custom bracket.",
+      "specs": {
+        "lens_size_inch": "3.0 Inch",
+        "lens_type": "Blue Lens",
+        "cutoff_type": "RHD Flat",
+        "color_temp_kelvin": "6000K",
+        "voltage": "12V DC",
+        "low_beam_watt": "60W",
+        "high_beam_watt": "70W",
+        "driver_type": "Internal",
+        "cooling": "High-Speed Ball Bearing Fan",
+        "dimensions": "148 x 92 x 80 mm",
+        "weight_gram": 820,
+        "warranty_period": "18 Bulan Tukar Baru (sesuai syarat)",
+        "highlights": [
+          "Lebar sinar 3 lane jalan tol",
+          "High beam laser-assisted fokus jauh",
+          "Ideal untuk mobil dan motor sport/big matic"
+        ]
+      },
+      "is_active": true,
+      "created_at": "2026-12-01T00:00:00.000Z",
+      "updated_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "prod-aes-laser-d2",
+      "slug": "lampu-tembak-laser-aes-d2-mini",
+      "name": "Lampu Tembak Laser AES D2 Mini",
+      "category": "laser",
+      "short_description": "Lampu tembak tambahan 2 warna (Putih & Kuning) untuk menembus hujan deras dan kabut.",
+      "box_contents": [
+        "2x Lampu Laser AES D2 Mini",
+        "2x Bracket & baut L",
+        "Driver eksternal tahan air"
+      ],
+      "electrical_notes": "Disarankan menggunakan saklar terpisah 3-mode (Low Kuning, High Putih, Off) dan relay mini.",
+      "installation_notes": "Bisa dipasang di bawah segitiga motor, crashbar, atau grill bumper mobil.",
+      "specs": {
+        "lens_size_inch": "1.5 Inch",
+        "lens_type": "Dual Optical Lens",
+        "cutoff_type": "Flat Cut-off",
+        "color_temp_kelvin": "3000K (Kuning) / 6000K (Putih)",
+        "voltage": "12V - 24V DC",
+        "low_beam_watt": "20W",
+        "high_beam_watt": "20W",
+        "driver_type": "Eksternal Waterproof",
+        "cooling": "CNC Aluminium Body + Mini Fan",
+        "waterproof_rating": "IP67",
+        "weight_gram": 450,
+        "warranty_period": "6 Bulan",
+        "highlights": [
+          "2 warna instan: kuning tembus kabut, putih untuk jalan kering",
+          "Body CNC ringkas, mudah diselipkan di grill/spakbor"
+        ]
+      },
+      "is_active": true,
+      "created_at": "2026-12-01T00:00:00.000Z",
+      "updated_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "prod-shroud-bmw",
+      "slug": "shroud-bmw-classic-2-5-inch",
+      "name": "Shroud BMW Classic 2.5 Inch (Crystal)",
+      "category": "shroud",
+      "short_description": "Casing/shroud model BMW Classic dengan angel eyes LED kristal untuk mempercantik tampilan proyektor 2.5 inch.",
+      "box_contents": [
+        "1x / 2x Shroud BMW Classic 2.5\"",
+        "Ring Angel Eyes LED + Inverter"
+      ],
+      "electrical_notes": "Kabel angel eyes disambung ke jalur lampu senja/kota 12V.",
+      "installation_notes": "Pas langsung ke proyektor BiLED 2.5 inch dengan 4 baut pengunci.",
+      "specs": {
+        "lens_size_inch": "2.5 Inch",
+        "color_temp_kelvin": "6000K (Putih) / Ice Blue",
+        "voltage": "12V DC",
+        "weight_gram": 180,
+        "warranty_period": "3 Bulan"
+      },
+      "is_active": true,
+      "created_at": "2026-12-01T00:00:00.000Z",
+      "updated_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "prod-relay-set",
+      "slug": "kabel-relay-set-biled-aes-h4",
+      "name": "Kabel Relay Set BiLED AES (Soket H4)",
+      "category": "relay",
+      "short_description": "Kabel set relay rakitan tebal dengan sekring pengaman untuk menjaga arus BiLED tetap stabil.",
+      "box_contents": [
+        "1x Kabel Relay Set 12V 40A + Sekring 20A"
+      ],
+      "electrical_notes": "Kabel merah ke positif aki, hitam ke massa/negatif, soket H4 ke soket bawaan.",
+      "installation_notes": "Plug & play untuk motor/mobil dengan soket lampu utama H4.",
+      "specs": {
+        "voltage": "12V DC",
+        "driver_type": "Relay 40A + Sekring",
+        "weight_gram": 250,
+        "warranty_period": "3 Bulan"
+      },
+      "is_active": true,
+      "created_at": "2026-12-01T00:00:00.000Z",
+      "updated_at": "2026-12-01T00:00:00.000Z"
+    }
+  ],
+  "variants": [
+    {
+      "id": "var-turbo-se-1",
+      "product_id": "prod-aes-turbo-se",
+      "sku": "AES-TSE-25-1",
+      "name": "Satuan (1 Pcs)",
+      "unit_label": "Satuan",
+      "price": 680000,
+      "weight_gram": 700,
+      "stock": 13,
+      "stock_source_id": null,
+      "stock_multiplier": 1,
+      "install_fee": 250000,
+      "supports_install": true,
+      "is_default": true,
+      "is_active": true
+    },
+    {
+      "id": "var-turbo-se-2",
+      "product_id": "prod-aes-turbo-se",
+      "sku": "AES-TSE-25-2",
+      "name": "Sepasang (2 Pcs)",
+      "unit_label": "Sepasang",
+      "price": 1320000,
+      "weight_gram": 1400,
+      "stock": 0,
+      "stock_source_id": "var-turbo-se-1",
+      "stock_multiplier": 2,
+      "install_fee": 450000,
+      "supports_install": true,
+      "is_default": false,
+      "is_active": true
+    },
+    {
+      "id": "var-exp-1",
+      "product_id": "prod-aes-experience",
+      "sku": "AES-EXP-30-1",
+      "name": "Satuan (1 Pcs)",
+      "unit_label": "Satuan",
+      "price": 980000,
+      "weight_gram": 900,
+      "stock": 8,
+      "stock_source_id": null,
+      "stock_multiplier": 1,
+      "install_fee": 300000,
+      "supports_install": true,
+      "is_default": true,
+      "is_active": true
+    },
+    {
+      "id": "var-exp-2",
+      "product_id": "prod-aes-experience",
+      "sku": "AES-EXP-30-2",
+      "name": "Sepasang (2 Pcs)",
+      "unit_label": "Sepasang",
+      "price": 1900000,
+      "weight_gram": 1800,
+      "stock": 0,
+      "stock_source_id": "var-exp-1",
+      "stock_multiplier": 2,
+      "install_fee": 550000,
+      "supports_install": true,
+      "is_default": false,
+      "is_active": true
+    },
+    {
+      "id": "var-d2-set",
+      "product_id": "prod-aes-laser-d2",
+      "sku": "AES-D2-SET",
+      "name": "Sepasang (2 Pcs)",
+      "unit_label": "Sepasang",
+      "price": 385000,
+      "weight_gram": 500,
+      "stock": 10,
+      "stock_source_id": null,
+      "stock_multiplier": 1,
+      "install_fee": 150000,
+      "supports_install": true,
+      "is_default": true,
+      "is_active": true
+    },
+    {
+      "id": "var-shroud-1",
+      "product_id": "prod-shroud-bmw",
+      "sku": "SHR-BMW-25-1",
+      "name": "Satuan (1 Pcs)",
+      "unit_label": "Satuan",
+      "price": 110000,
+      "weight_gram": 200,
+      "stock": 20,
+      "stock_source_id": null,
+      "stock_multiplier": 1,
+      "install_fee": 0,
+      "supports_install": false,
+      "is_default": true,
+      "is_active": true
+    },
+    {
+      "id": "var-relay-1",
+      "product_id": "prod-relay-set",
+      "sku": "RLY-AES-H4-1",
+      "name": "1 Set Kabel Relay",
+      "unit_label": "Set",
+      "price": 95000,
+      "weight_gram": 250,
+      "stock": 25,
+      "stock_source_id": null,
+      "stock_multiplier": 1,
+      "install_fee": 0,
+      "supports_install": false,
+      "is_default": true,
+      "is_active": true
+    }
+  ],
+  "media": [
+    {
+      "id": "med-1",
+      "product_id": "prod-aes-turbo-se",
+      "type": "product",
+      "url": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80",
+      "caption": "Unit BiLED AES Turbo SE 2.5\" Blue Lens",
+      "sort_order": 1
+    },
+    {
+      "id": "med-2",
+      "product_id": "prod-aes-turbo-se",
+      "type": "low_beam",
+      "url": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80",
+      "caption": "Hasil Sinar Low Beam RHD (Cut-off Rapi)",
+      "vehicle_tag": "motor",
+      "sort_order": 2
+    },
+    {
+      "id": "med-3",
+      "product_id": "prod-aes-turbo-se",
+      "type": "high_beam",
+      "url": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80",
+      "caption": "Hasil Sinar High Beam Fokus Jauh",
+      "vehicle_tag": "mobil",
+      "sort_order": 3
+    },
+    {
+      "id": "med-4",
+      "product_id": "prod-aes-turbo-se",
+      "type": "installed",
+      "url": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=900&q=80",
+      "caption": "Terpasang rapi di Honda Vario 160",
+      "vehicle_tag": "motor",
+      "sort_order": 4
+    },
+    {
+      "id": "med-5",
+      "product_id": "prod-aes-experience",
+      "type": "product",
+      "url": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=900&q=80",
+      "caption": "Unit BiLED AES Experience 3.0\"",
+      "sort_order": 1
+    },
+    {
+      "id": "med-6",
+      "product_id": "prod-aes-experience",
+      "type": "low_beam",
+      "url": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80",
+      "caption": "Low Beam 3.0\" Lebar 3 Jalur",
+      "vehicle_tag": "mobil",
+      "sort_order": 2
+    },
+    {
+      "id": "med-7",
+      "product_id": "prod-aes-laser-d2",
+      "type": "product",
+      "url": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=900&q=80",
+      "caption": "Lampu Tembak Laser AES D2 Mini",
+      "sort_order": 1
+    },
+    {
+      "id": "med-8",
+      "product_id": "prod-shroud-bmw",
+      "type": "product",
+      "url": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80",
+      "caption": "Shroud BMW Classic 2.5\" Crystal",
+      "sort_order": 1
+    },
+    {
+      "id": "med-9",
+      "product_id": "prod-relay-set",
+      "type": "product",
+      "url": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80",
+      "caption": "Kabel Relay Set BiLED AES H4",
+      "sort_order": 1
+    }
+  ],
+  "compatibilities": [
+    {
+      "id": "comp-1",
+      "product_id": "prod-aes-turbo-se",
+      "vehicle_type": "motor",
+      "brand": "Honda",
+      "model": "Vario 160",
+      "year_start": 2022,
+      "year_end": 2026,
+      "level": "need_bracket",
+      "notes": "Perlu bracket custom & coak tipis belakang reflektor."
+    },
+    {
+      "id": "comp-2",
+      "product_id": "prod-aes-turbo-se",
+      "vehicle_type": "motor",
+      "brand": "Yamaha",
+      "model": "NMAX",
+      "year_start": 2020,
+      "year_end": 2026,
+      "level": "plug_and_play",
+      "notes": "Muat rapi dengan bracket PnP NMAX."
+    },
+    {
+      "id": "comp-3",
+      "product_id": "prod-aes-turbo-se",
+      "vehicle_type": "mobil",
+      "brand": "Honda",
+      "model": "Brio",
+      "year_start": 2018,
+      "year_end": 2026,
+      "level": "plug_and_play",
+      "notes": "Disarankan ambil varian Sepasang (2 Pcs) + Relay Set H4."
+    },
+    {
+      "id": "comp-4",
+      "product_id": "prod-aes-experience",
+      "vehicle_type": "mobil",
+      "brand": "Toyota",
+      "model": "Innova Reborn",
+      "year_start": 2016,
+      "year_end": 2023,
+      "level": "plug_and_play",
+      "notes": "Muat sempurna untuk proyektor 3.0 inch."
+    },
+    {
+      "id": "comp-5",
+      "product_id": "prod-aes-experience",
+      "vehicle_type": "motor",
+      "brand": "Honda",
+      "model": "PCX 160",
+      "year_start": 2021,
+      "year_end": 2026,
+      "level": "consult",
+      "notes": "Ruang reflektor sempit untuk 3.0\", konsultasikan ke admin/teknisi."
+    }
+  ],
+  "orders": [
+    {
+      "id": "ef2f9d00-1693-47e1-8199-93f4984e7387",
+      "order_code": "DNM-261223-8389",
+      "public_token": "6beb0921db6f58ade12c5d47c42fff32",
+      "idempotency_key": "dacea36d-85cc-4cd2-aa6e-7300a44a40ca",
+      "customer_name": "jupri",
+      "customer_wa": "081234567890",
+      "customer_email": "jupri@gmail.com",
+      "shipping_address": "kfsjf",
+      "shipping_courier": "jne_reg",
+      "fulfillment_type": "delivery",
+      "payment_method": "manual_transfer",
+      "subtotal_items": 680000,
+      "total_install_fee": 0,
+      "shipping_cost": 18000,
+      "total_amount": 698000,
+      "order_status": "packed",
+      "payment_status": "paid",
+      "payment_expires_at": "2026-12-24T06:13:37.456Z",
+      "late_payment_flag": false,
+      "created_at": "2026-12-23T06:13:37.456Z",
+      "updated_at": "2026-12-23T06:48:17.216Z"
+    }
+  ],
+  "order_items": [
+    {
+      "id": "8a6ab5fc-c63a-4e39-b4fb-8904571ffedd",
+      "order_id": "ef2f9d00-1693-47e1-8199-93f4984e7387",
+      "product_id": "prod-aes-turbo-se",
+      "variant_id": "var-turbo-se-1",
+      "product_name": "BiLED AES Turbo SE 2.5 Inch",
+      "variant_name": "Satuan (1 Pcs)",
+      "unit_label": "Satuan",
+      "sku": "AES-TSE-25-1",
+      "quantity": 1,
+      "unit_price": 680000,
+      "install_fee_per_unit": 0,
+      "is_install_package": false,
+      "line_total": 680000
+    }
+  ],
+  "payments": [
+    {
+      "id": "9d6b902a-dbcd-4c2a-b9a1-73a0cd6196fe",
+      "order_id": "ef2f9d00-1693-47e1-8199-93f4984e7387",
+      "method": "manual_transfer",
+      "external_ref": "DNM-261223-8389",
+      "amount": 698000,
+      "status": "paid",
+      "created_at": "2026-12-23T06:13:37.456Z",
+      "paid_at": "2026-12-23T06:48:17.216Z",
+      "verified_by": "staff-admin-1"
+    }
+  ],
+  "bookings": [],
+  "workshop_slots": [],
+  "webhook_events": [],
+  "refunds": [],
+  "staff_users": [
+    {
+      "id": "staff-admin-1",
+      "name": "Owner DNMCUSTOM",
+      "email": "admin@dnmcustom.id",
+      "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "role": "admin",
+      "mfa_enabled": true,
+      "is_active": true,
+      "created_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "staff-tech-1",
+      "name": "Teknisi Budi",
+      "email": "teknisi@dnmcustom.id",
+      "password_hash": "89f4c09f0710cd9ccbb2dbf74df4f22c931902a9127965b5b6afd74937bf957d",
+      "role": "technician",
+      "mfa_enabled": false,
+      "is_active": true,
+      "created_at": "2026-12-01T00:00:00.000Z"
+    }
+  ],
+  "staff_sessions": [
+    {
+      "token": "2f1cdd2a297a87f489a4fc8e5c0ba8329ff40ac9cb0ed1c5",
+      "user_id": "staff-admin-1",
+      "role": "admin",
+      "expires_at": "2026-12-23T17:54:08.805Z"
+    }
+  ],
+  "audit_logs": [
+    {
+      "id": "a9f06503-29c0-4ef8-904b-9213a9d1a796",
+      "staff_id": "staff-admin-1",
+      "staff_name": "Owner DNMCUSTOM",
+      "action": "approve_payment",
+      "entity_type": "order",
+      "entity_id": "DNM-261223-8389",
+      "details": "Verifikasi pembayaran lunas",
+      "created_at": "2026-12-23T06:48:16.961Z"
+    },
+    {
+      "id": "2fa5a07b-e0c8-4427-b4ce-1a51a815e3fb",
+      "staff_id": "staff-admin-1",
+      "staff_name": "Owner DNMCUSTOM",
+      "action": "approve_payment",
+      "entity_type": "order",
+      "entity_id": "DNM-261223-8389",
+      "details": "Verifikasi pembayaran lunas",
+      "created_at": "2026-12-23T06:48:17.216Z"
+    }
+  ],
+  "analytics_events": [
+    {
+      "id": "dff76a17-2f8f-4cd0-9b84-4993f942f411",
+      "event_name": "order_created",
+      "metadata": {
+        "order_code": "DNM-261223-8389",
+        "fulfillment_type": "delivery",
+        "total_amount": 698000
+      },
+      "created_at": "2026-12-23T06:13:37.456Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "1fc71163-9cd3-4f65-b324-b8007ecaf0ce",
+      "name": "jupri",
+      "email": "jupri@gmail.com",
+      "wa_number": "081234567890",
+      "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "created_at": "2026-12-23T06:12:47.276Z"
+    }
+  ],
+  "customer_sessions": [
+    {
+      "token": "73d14d2925f33e81335e4228cdbad7b91eeace463e5702a6",
+      "customer_id": "1fc71163-9cd3-4f65-b324-b8007ecaf0ce",
+      "expires_at": "2026-12-30T06:12:47.277Z"
+    }
+  ],
+  "reviews": []
+}
